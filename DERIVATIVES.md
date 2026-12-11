@@ -29,6 +29,10 @@ python3 tools/generate_derivatives.py
 
 SVG をそのまま使える場所では、派生物ではなく正本の `svg/TORO.svg` を使う。
 
+## 地図向けの派生デザイン
+
+3D 地図のアイコンは、文字が TORO 3D Map となる派生デザインであり、生成元は `svg/TORO-3DMap.svg` である。字形は正本と同じ Newsreader Light のアウトラインで、正本の配置を地図向けに組み替えている。`manifest.json` では生成元が `svg/TORO-3DMap.svg` であることを各ファイルへ記録している。
+
 ## 正本のデザイン
 
 文字は Newsreader Light の字形をアウトライン化したパスで保持しているため、表示する環境のフォントには依存しない。左半分は黒地に白文字、右半分は白地に黒文字で、分割の位置は横幅の中央である。

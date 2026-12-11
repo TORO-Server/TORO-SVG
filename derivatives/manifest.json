@@ -64,6 +64,30 @@
       "height": 64,
       "sha256": "be009954cd3a033b2a6ceff23805d23a609f076424fb036f611833d95f97b029",
       "source": "svg/LGBTORO.svg"
+    },
+    "3d-map-512.png": {
+      "width": 512,
+      "height": 512,
+      "sha256": "e89e73eb7db3d94333b7aae2df4378eb9346bea09cc7bb903b073a23d98df43b",
+      "source": "svg/TORO-3DMap.svg"
+    },
+    "3d-map-192.png": {
+      "width": 192,
+      "height": 192,
+      "sha256": "70355cb9054b4a7dcdbfd2076ed087e2bdf6dfd8f43610a0a5797730df6087ac",
+      "source": "svg/TORO-3DMap.svg"
+    },
+    "3d-map-apple-180.png": {
+      "width": 180,
+      "height": 180,
+      "sha256": "97a9a06c8c02039e3352fa5478541f7f5d04ed8897d6b6c1bb6e82f1611564c9",
+      "source": "svg/TORO-3DMap.svg"
+    },
+    "3d-map-maskable-512.png": {
+      "width": 512,
+      "height": 512,
+      "sha256": "4ebe68688975318f59b9564f30959d73d2637495332609690c6d3909e633f7d7",
+      "source": "svg/TORO-3DMap.svg"
     }
   }
 }
