@@ -1,0 +1,58 @@
+{
+  "canonical": "svg/TORO.svg",
+  "canonical_sha256": "4aa6050ccb7ce56330313216754d448af819758b935024f0c2c827351b6a0261",
+  "derivatives": {
+    "icon-1024.png": {
+      "width": 1024,
+      "height": 1024,
+      "sha256": "93cd3f64edf2d91b415dae31edbdfbcbe03c4b23db7587a664cb2713e0718b41"
+    },
+    "icon-512.png": {
+      "width": 512,
+      "height": 512,
+      "sha256": "c85f9f2197d3c6bf0f844067810bf46a74aaeb55ab3a1c9a92a555531b1d0516"
+    },
+    "icon-192.png": {
+      "width": 192,
+      "height": 192,
+      "sha256": "5a78c0b81b068cfd2ea4fdf4e5027954c0f5e92f3a1b878776b9e8df370397f2"
+    },
+    "icon-180.png": {
+      "width": 180,
+      "height": 180,
+      "sha256": "ccb23f3a6b3d69546257e68f3f974aa837a77faf27a16a5c9be9e6b045816c07"
+    },
+    "server-icon-64.png": {
+      "width": 64,
+      "height": 64,
+      "sha256": "747f0d33b07a1715c20ad23ba51ce688e3440ce66329ec1059e90c083d1e3adf"
+    },
+    "favicon-32.png": {
+      "width": 32,
+      "height": 32,
+      "sha256": "23db5dc68e5bfd9549b3b65c0354364d3414f2defcc672c1d639cf6d7fe9469a"
+    },
+    "maskable-512.png": {
+      "width": 512,
+      "height": 512,
+      "sha256": "fab323b0e985215b757191cc8c8ae7db1693798cf8af83f635df3acd594eadf7"
+    },
+    "favicon.ico": {
+      "sizes": [
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          48,
+          48
+        ]
+      ],
+      "sha256": "3ad346ead019e4e383e139a1308a376cc8f32fae7b430efd200b9a82be693332"
+    }
+  }
+}
