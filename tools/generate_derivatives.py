@@ -32,6 +32,8 @@ CANONICAL = ROOT / "svg" / "TORO.svg"
 OUT_DIR = ROOT / "derivatives"
 
 # name -> (width, height, note about where the size comes from)
+LGBT_SOURCE = ROOT / "svg" / "LGBTORO.svg"
+
 PLAIN_SIZES = {
     "icon-1024.png": (1024, 1024),
     "icon-512.png": (512, 512),
@@ -93,6 +95,24 @@ def main() -> None:
         "width": MASKABLE_SIZE,
         "height": MASKABLE_SIZE,
         "sha256": sha256(maskable_path.read_bytes()),
+    }
+
+    inverse_path = OUT_DIR / "server-icon-64-inverse.png"
+    from PIL import ImageChops
+    base64_img = render(CANONICAL, 64)
+    ImageChops.invert(base64_img).save(inverse_path)
+    entries["server-icon-64-inverse.png"] = {
+        "width": 64,
+        "height": 64,
+        "sha256": sha256(inverse_path.read_bytes()),
+    }
+
+    lgb_path = OUT_DIR / "lgbtoro-64.png"
+    render(LGBT_SOURCE, 64).save(lgb_path)
+    entries["lgbtoro-64.png"] = {
+        "width": 64,
+        "height": 64,
+        "sha256": sha256(lgb_path.read_bytes()),
     }
 
     ico_path = OUT_DIR / ICO_NAME

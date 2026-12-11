@@ -21,7 +21,9 @@ python3 tools/generate_derivatives.py
 | `icon-192.png` | PNG、192×192 | PWA のアイコン |
 | `icon-180.png` | PNG、180×180 | Apple のタッチアイコン |
 | `maskable-512.png` | PNG、512×512 | PWA のマスカブルアイコン。ロゴを70パーセントに縮小し、安全領域へ収めている |
-| `server-icon-64.png` | PNG、64×64 | Minecraft のサーバーアイコン。Minecraft の仕様で 64×64 の PNG に限られる。ファイル名は `server-icon.png` として配置する |
+| `server-icon-64.png` | PNG、64×64 | Minecraft のサーバーアイコン。Minecraft の仕様で 64×64 の PNG に限られる |
+| `server-icon-64-inverse.png` | PNG、64×64 | Minecraft のサーバーアイコンの色反転版。`server-icon-64.png` の各ピクセルの色を反転して生成する |
+| `lgbtoro-64.png` | PNG、64×64 | Minecraft のサーバーアイコンの虹色版。生成元は `svg/LGBTORO.svg` である |
 | `favicon-32.png` | PNG、32×32 | ブラウザーのファビコン |
 | `favicon.ico` | ICO、16×16 と 32×32 と 48×48 を同梱 | ブラウザーのファビコン |
 

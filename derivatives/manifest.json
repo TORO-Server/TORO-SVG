@@ -53,6 +53,17 @@
         ]
       ],
       "sha256": "3ad346ead019e4e383e139a1308a376cc8f32fae7b430efd200b9a82be693332"
+    },
+    "server-icon-64-inverse.png": {
+      "width": 64,
+      "height": 64,
+      "sha256": "998b51b87752223b798341e37cc24ad8076ed2b2ed49293632b17805273d9dc2"
+    },
+    "lgbtoro-64.png": {
+      "width": 64,
+      "height": 64,
+      "sha256": "be009954cd3a033b2a6ceff23805d23a609f076424fb036f611833d95f97b029",
+      "source": "svg/LGBTORO.svg"
     }
   }
 }
